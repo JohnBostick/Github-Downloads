@@ -154,13 +154,14 @@ function runmatch () {
             });
             let updatearr = document.getElementsByClassName("BorderGrid-row hide-sm hide-md")[0].childNodes[1].childNodes
             let updatetag = updatearr[updatearr.length - 2];
+            if(totaldown <= 100) totaldown = `${totaldown} downloads`;
             updatetag.innerHTML = `
             <div class="mt-2 mb-2">
                 <a style="cursor: pointer;" class="Link--muted">
                     <div data-view-component="true" class="css-truncate css-truncate-target">
                         <svg aria-hidden="true" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-tag">
                         <path xmlns="http://www.w3.org/2000/svg" fill-rule="evenodd" d="M7.47 10.78a.75.75 0 001.06 0l3.75-3.75a.75.75 0 00-1.06-1.06L8.75 8.44V1.75a.75.75 0 00-1.5 0v6.69L4.78 5.97a.75.75 0 00-1.06 1.06l3.75 3.75zM3.75 13a.75.75 0 000 1.5h8.5a.75.75 0 000-1.5h-8.5z"></path></svg>
-                            <span class="ml-1 wb-break-all">
+                            <span class="ml-2 wb-break-all">
                                 <strong>${totaldown}</strong>
                             </span>
                     </div>
